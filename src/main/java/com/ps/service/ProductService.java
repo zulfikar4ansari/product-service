@@ -1,6 +1,7 @@
 package com.ps.service;
 
 import com.ps.entity.Product;
+import com.ps.exception.ProductNotFoundException;
 import com.ps.repository.ProductRepository;
 import org.springframework.stereotype.Service;
 
@@ -28,7 +29,7 @@ public class ProductService
 
     public Product getById(Long id)
     {
-        return productRepository.findById(id).orElseThrow(()->new RuntimeException("Product Not Found"));
+        return productRepository.findById(id).orElseThrow(()->new ProductNotFoundException(id));
     }
 
     public Product update(Long id, Product product)

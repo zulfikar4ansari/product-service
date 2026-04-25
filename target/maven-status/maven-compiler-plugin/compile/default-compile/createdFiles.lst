@@ -1,5 +1,8 @@
 com\ps\repository\ProductRepository.class
-com\ps\entity\Product.class
+com\ps\exception\ProductNotFoundException.class
 com\ps\service\ProductService.class
 com\ps\controller\ProductController.class
 com\ps\ProductServiceApplication.class
+com\ps\exception\GlobalExceptionHandler.class
+com\ps\entity\Product.class
+com\ps\exception\ApiError.class
