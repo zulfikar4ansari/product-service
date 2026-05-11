@@ -1,4 +1,4 @@
-# Created at 2026-04-26T00:55:17.276
+# Created at 2026-05-10T15:38:19.957
 Boot Manifest-JAR contains absolute paths in classpath 'D:\Tutorial\Java\Int_Workspace\ZulfiPrac\interviewPOC\awsDev\product-service\target\test-classes'
 Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
 'other' has different root

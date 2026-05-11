@@ -29,6 +29,9 @@ public class ProductService
 
     public Product getById(Long id)
     {
+        System.out.println("getById() method executed");
+
+
         return productRepository.findById(id).orElseThrow(()->new ProductNotFoundException(id));
     }
 
